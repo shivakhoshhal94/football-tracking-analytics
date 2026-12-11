@@ -1,0 +1,181 @@
+{
+  "run": {
+    "model": "yolo11n.pt",
+    "tracker": "ByteTrack",
+    "device": "cpu",
+    "input_resolution": {
+      "width": 1590,
+      "height": 676
+    },
+    "input_fps": 30.0,
+    "processed_frames": 600,
+    "processing_time_seconds": 156.197,
+    "average_processing_fps": 3.841,
+    "person_detections": 9471,
+    "ball_detections": 136,
+    "unique_person_track_ids": 109,
+    "unique_ball_track_ids": 15,
+    "frames_with_ball_detections": 132
+  },
+  "confidence_by_class": {
+    "person": {
+      "count": 9471.0,
+      "mean": 0.6524,
+      "std": 0.1326,
+      "min": 0.2501,
+      "25%": 0.5854,
+      "50%": 0.6826,
+      "75%": 0.7492,
+      "max": 0.9547
+    },
+    "sports ball": {
+      "count": 136.0,
+      "mean": 0.4746,
+      "std": 0.1735,
+      "min": 0.2503,
+      "25%": 0.3289,
+      "50%": 0.4566,
+      "75%": 0.5913,
+      "max": 0.9118
+    }
+  },
+  "confidence_histogram": {
+    "bin_edges": [
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      1.0
+    ],
+    "counts_by_class": {
+      "person": [
+        182,
+        215,
+        236,
+        281,
+        386,
+        528,
+        787,
+        1141,
+        1547,
+        1829,
+        1603,
+        641,
+        46,
+        45,
+        4
+      ],
+      "sports ball": [
+        23,
+        23,
+        9,
+        12,
+        18,
+        11,
+        8,
+        6,
+        10,
+        4,
+        2,
+        8,
+        1,
+        1,
+        0
+      ]
+    }
+  },
+  "person_detections_per_frame": {
+    "count": 600.0,
+    "mean": 15.785,
+    "std": 4.675,
+    "min": 1.0,
+    "25%": 15.0,
+    "50%": 17.0,
+    "75%": 18.0,
+    "max": 21.0
+  },
+  "ball_detection_frames": 132,
+  "ball_detection_frame_pct": 22.0,
+  "track_id_counts": {
+    "person": {
+      "assigned": 9119,
+      "unassigned": 352
+    },
+    "sports ball": {
+      "assigned": 68,
+      "unassigned": 68
+    },
+    "overall": {
+      "assigned": 9187,
+      "unassigned": 420
+    }
+  },
+  "track_id_pct": {
+    "person": {
+      "assigned": 96.2834,
+      "unassigned": 3.7166
+    },
+    "sports ball": {
+      "assigned": 50.0,
+      "unassigned": 50.0
+    },
+    "overall": {
+      "assigned": 95.6282,
+      "unassigned": 4.3718
+    }
+  },
+  "track_lengths_by_class": {
+    "person": {
+      "observed_frames_count": 109.0,
+      "observed_frames_mean": 83.6606,
+      "observed_frames_std": 94.3525,
+      "observed_frames_min": 1.0,
+      "observed_frames_25%": 5.0,
+      "observed_frames_50%": 47.0,
+      "observed_frames_75%": 136.0,
+      "observed_frames_max": 351.0,
+      "elapsed_seconds_count": 109.0,
+      "elapsed_seconds_mean": 2.8006,
+      "elapsed_seconds_std": 3.174,
+      "elapsed_seconds_min": 0.0,
+      "elapsed_seconds_25%": 0.2,
+      "elapsed_seconds_50%": 1.6667,
+      "elapsed_seconds_75%": 4.5,
+      "elapsed_seconds_max": 11.6667
+    },
+    "sports ball": {
+      "observed_frames_count": 15.0,
+      "observed_frames_mean": 4.5333,
+      "observed_frames_std": 5.2081,
+      "observed_frames_min": 1.0,
+      "observed_frames_25%": 1.0,
+      "observed_frames_50%": 4.0,
+      "observed_frames_75%": 4.0,
+      "observed_frames_max": 18.0,
+      "elapsed_seconds_count": 15.0,
+      "elapsed_seconds_mean": 0.12,
+      "elapsed_seconds_std": 0.1799,
+      "elapsed_seconds_min": 0.0,
+      "elapsed_seconds_25%": 0.0,
+      "elapsed_seconds_50%": 0.1,
+      "elapsed_seconds_75%": 0.1,
+      "elapsed_seconds_max": 0.6
+    }
+  },
+  "short_lived_max_observed_frames": 5,
+  "short_lived_tracks_by_class": {
+    "person": 28,
+    "sports ball": 12
+  }
+}

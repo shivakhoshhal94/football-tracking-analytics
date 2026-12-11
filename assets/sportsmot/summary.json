@@ -1,0 +1,31 @@
+{
+  "sequence": "v_ITo3sCnpw_k_c010",
+  "split": "val",
+  "frame_count": 560,
+  "source_fps": 25,
+  "width": 1280,
+  "height": 720,
+  "gt_boxes": 7705,
+  "gt_ids": 20,
+  "prediction_rows": 6947,
+  "gt_boxes_extending_outside_image": 0,
+  "processing_fps": 4.987,
+  "device": "cpu",
+  "scores_fraction": {
+    "HOTA": 0.5556805758785699,
+    "DetA": 0.6577385700588344,
+    "AssA": 0.4726894989678631,
+    "MOTA": 0.7623621025308241,
+    "MOTP": 0.8452117603735224,
+    "IDF1": 0.5868140868140869,
+    "precision": 0.9288901684180222,
+    "recall": 0.8375081116158338
+  },
+  "counts": {
+    "TP": 6453,
+    "FP": 494,
+    "FN": 1252,
+    "IDSW": 85,
+    "Frag": 128
+  }
+}

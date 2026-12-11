@@ -1,0 +1,13 @@
+{
+  "archive": "https://huggingface.co/datasets/MCG-NJU/SportsMOT/resolve/main/dataset/val.tar",
+  "archive_etag": "a0c651e8787f827b2cb187c8401feb947b5c77a59aa454f272c3dff7ccf87263",
+  "excluded_fixtures": ["Tottenham Hotspur vs Arsenal", "Borussia Dortmund vs Schalke"],
+  "sequences": {
+    "v_dw7LOz17Omg_c053": {"frames": 550, "start_mib": 3040, "fixture": "Bayern Munich vs Borussia Dortmund"},
+    "v_G-vNjfx1GGc_c004": {"frames": 675, "start_mib": 5792, "fixture": "Norwich City vs Ipswich Town"},
+    "v_i2_L4qquVg0_c006": {"frames": 888, "start_mib": 3928, "fixture": "Liverpool vs Manchester United"},
+    "v_dw7LOz17Omg_c067": {"frames": 450, "start_mib": 6000, "fixture": "Bayern Munich vs Borussia Dortmund"},
+    "v_G-vNjfx1GGc_c008": {"frames": 480, "start_mib": 2896, "fixture": "Norwich City vs Ipswich Town"}
+  },
+  "width": 1280, "height": 720, "fps": 25
+}

@@ -1,0 +1,105 @@
+{
+  "original_sha256": {
+    "baseline_tracking.py": "7fa601f75bc9821e32aaff423b6b068fcaf8e22a8d2fdd272b2bab8fb3765738",
+    "input/match_20s.mp4": "2ebd6c878a4dbf6f076cf114fae3a19ed291c1da0786956c59a059ba291697dd",
+    "outputs/baseline/tracks.csv": "cad203f0b4bebee9d7f47c5e48eb73b958474fc128667d10edb986d08bcc5140",
+    "outputs/baseline/tracked_video.mp4": "cbb9d4356632aab7c8ef59754797bc36b2bb8d16d4a0cee741c29cbeddd76fd5",
+    "outputs/baseline/run_summary.json": "60ba49370e7e1181243d8be901129f2fbe3ab2405df6298e129e253784d065f9"
+  },
+  "development_archives": {
+    "E00/E01": {
+      "asset_sha256": "b2bce2bc4ba227b5af8c9ebf9cc065b47a912d99493781cd97b9d484fa811b72",
+      "run_sha256": "b2bce2bc4ba227b5af8c9ebf9cc065b47a912d99493781cd97b9d484fa811b72",
+      "runs": [
+        "e00",
+        "e01"
+      ]
+    },
+    "E02": {
+      "asset_sha256": "984db140a61fd545bbae99c2b3bc459a5eb9491317763ef78e87cc56104cd027",
+      "run_sha256": "0218ffaa2df7286496b721986d5e79077d99dd5b9aab13fd6e6c299f178c8965",
+      "runs": [
+        "E00",
+        "E01",
+        "E02-A",
+        "E02-B",
+        "E02-C",
+        "E02-D"
+      ]
+    },
+    "E03": {
+      "asset_sha256": "1065e6f55c57f73a51ed0fb92998b6093154219638613403ad657bdd1a244610",
+      "run_sha256": "cd4b84080b52686258c79c2135c27c49ed1b4b6e7b64a9bd73a55a787e74fe30",
+      "runs": [
+        "E01",
+        "E03-A",
+        "E03-B",
+        "E03-C"
+      ]
+    },
+    "E04": {
+      "asset_sha256": "7617579ffb0860f957fb2cab7fb020ef0ccd509d57332290ea5ea4fbfbe91d06",
+      "run_sha256": "cfeec88215cdf4e11a10848595af53e5da53ea38a7fb306172852806103ed9da",
+      "runs": [
+        "E03-C",
+        "E04-A",
+        "E04-B",
+        "E04-C"
+      ]
+    },
+    "E05": {
+      "asset_sha256": "d1524e0d683b58eac5cf05dd362dda3e13b9480d5ecf2718b095a51517295809",
+      "run_sha256": "e37b43175b789a4bc73cc425a98ad904a2511c257e38388c052d0bf64e9f8d62",
+      "runs": [
+        "E03-C",
+        "E05-A",
+        "E05-B"
+      ]
+    },
+    "E06": {
+      "asset_sha256": "451b37c21a6e046e5ed944c1697d445c491d195c5e60c84e830208c4a4745e6d",
+      "run_sha256": "cf4ab680d9ae89e7330de8722cf53705075a43d1a9e3a0646c6b9748731d319a",
+      "runs": [
+        "E03-C",
+        "E05-A",
+        "E06-A",
+        "E06-B"
+      ]
+    },
+    "E07": {
+      "asset_sha256": "8629b04c4e9777766f082e16c6852f01092cee46d30cabf7f900520a191bc20b",
+      "run_sha256": "3245bb4189202d48ecf69eee885f0437cbb6beb66256adc6bd7fa109dc6af1d5",
+      "runs": [
+        "E06-A",
+        "E07-A",
+        "E07-B"
+      ]
+    },
+    "E08": {
+      "asset_sha256": "65405f0f0dad9f1fdf718c54c5ae74a88cb37564d271a2f072e6cee20358187a",
+      "run_sha256": "445be41be49279e1042e4e8f8413ac3d6c98b1273e205b4ec750cff1864d4529",
+      "runs": [
+        "E07-B",
+        "E08-A",
+        "E08-B"
+      ]
+    }
+  },
+  "runtime": {
+    "python": "3.12.10",
+    "system": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "torch_threads": 10,
+    "opencv_threads": 1,
+    "packages": {
+      "ultralytics": "8.4.227",
+      "opencv-python": "5.1.0.95",
+      "torch": "2.8.0",
+      "torchvision": "0.23.0",
+      "numpy": "2.5.5",
+      "pandas": "2.2.2",
+      "psutil": "7.2.2",
+      "lap": "0.5.14"
+    }
+  }
+}

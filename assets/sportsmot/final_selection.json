@@ -1,0 +1,45 @@
+{
+  "dataset": "SportsMOT",
+  "split": "val",
+  "sport": "football",
+  "rule": "Round-robin by source in official validation-list order, then by clip order within source. Take up to five.",
+  "excluded_source_ids": [
+    "v_2QhNRucNC7E",
+    "v_ITo3sCnpw_k"
+  ],
+  "eligible_by_source": {
+    "v_dw7LOz17Omg": [
+      "v_dw7LOz17Omg_c053",
+      "v_dw7LOz17Omg_c067"
+    ],
+    "v_G-vNjfx1GGc": [
+      "v_G-vNjfx1GGc_c004",
+      "v_G-vNjfx1GGc_c008",
+      "v_G-vNjfx1GGc_c600",
+      "v_G-vNjfx1GGc_c601"
+    ],
+    "v_i2_L4qquVg0": [
+      "v_i2_L4qquVg0_c006",
+      "v_i2_L4qquVg0_c007",
+      "v_i2_L4qquVg0_c009",
+      "v_i2_L4qquVg0_c010"
+    ]
+  },
+  "selected": [
+    "v_dw7LOz17Omg_c053",
+    "v_G-vNjfx1GGc_c004",
+    "v_i2_L4qquVg0_c006",
+    "v_dw7LOz17Omg_c067",
+    "v_G-vNjfx1GGc_c008"
+  ],
+  "official_lists": {
+    "val": {
+      "url": "https://huggingface.co/datasets/MCG-NJU/SportsMOT/resolve/main/splits_txt/val.txt",
+      "sha256": "654ba012a67d38b690895991b4f69263e8ec51e8310e486f37f114783b9803b0"
+    },
+    "football": {
+      "url": "https://huggingface.co/datasets/MCG-NJU/SportsMOT/resolve/main/splits_txt/football.txt",
+      "sha256": "d88df018ec2a625ca5d30e4c02d6ff47bb118db2d8d22ca40d129cd9a3f2cf57"
+    }
+  }
+}

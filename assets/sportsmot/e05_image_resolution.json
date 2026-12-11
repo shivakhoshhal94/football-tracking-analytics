@@ -1,0 +1,913 @@
+{
+  "imgsz": {
+    "E03-C": 640,
+    "E05-A": 960,
+    "E05-B": 1280
+  },
+  "eval_iou": 0.5,
+  "crowd_iou": 0.1,
+  "detector": {
+    "ultralytics": "8.4.227",
+    "model": "yolo11n.pt",
+    "imgsz": {
+      "E03-C": 640,
+      "E05-A": 960,
+      "E05-B": 1280
+    },
+    "conf": 0.1,
+    "classes": [
+      0,
+      32
+    ],
+    "agnostic_nms": false,
+    "multi_label": false,
+    "max_nms": 30000,
+    "max_det": 300
+  },
+  "tracker": {
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer": 30,
+    "match_thresh": 0.9,
+    "fuse_score": true
+  },
+  "frames": {
+    "v_ITo3sCnpw_k_c010": 560,
+    "v_2QhNRucNC7E_c017": 450
+  },
+  "per_sequence": {
+    "E03-C": {
+      "v_ITo3sCnpw_k_c010": {
+        "frames": 560,
+        "seconds": 83.648,
+        "fps": 6.695,
+        "detector": {
+          "TP": 7218,
+          "FP": 1010,
+          "FN": 487,
+          "duplicates": 25,
+          "crowded_gt": 890,
+          "crowded_matched": 655,
+          "detections": 8228,
+          "matched_iou_sum": 6040.487628799624,
+          "small_gt": 5535,
+          "small_matched": 5063,
+          "small_iou_sum": 4151.3076301121455,
+          "medium_gt": 2021,
+          "medium_matched": 2008,
+          "medium_iou_sum": 1762.1274903196338,
+          "large_gt": 149,
+          "large_matched": 147,
+          "large_iou_sum": 127.05250836784384,
+          "precision": 0.8772484200291687,
+          "recall": 0.9367942894224529,
+          "crowded_recall": 0.7359550561797753,
+          "mean_matched_iou": 0.8368644539761186,
+          "sizes": {
+            "small": {
+              "gt": 5535,
+              "tp": 5063,
+              "fn": 472,
+              "recall": 0.9147244805781392,
+              "mean_matched_iou": 0.819930402945318
+            },
+            "medium": {
+              "gt": 2021,
+              "tp": 2008,
+              "fn": 13,
+              "recall": 0.9935675408213755,
+              "mean_matched_iou": 0.8775535310356742
+            },
+            "large": {
+              "gt": 149,
+              "tp": 147,
+              "fn": 2,
+              "recall": 0.9865771812080537,
+              "mean_matched_iou": 0.8643027780125432
+            }
+          }
+        },
+        "person_ids": 54,
+        "short_lived": 1,
+        "gaps": 25,
+        "ids_with_gaps": 13,
+        "input_shapes_nchw": [
+          [
+            1,
+            3,
+            384,
+            640
+          ]
+        ],
+        "model_stride": 32,
+        "rect": true,
+        "peak_working_set_bytes": 443039744,
+        "inference_latency_ms": {
+          "frames": 560,
+          "mean": 118.69774017541204,
+          "median": 110.49754999112338,
+          "p95": 165.2355049503967
+        },
+        "scores_fraction": {
+          "HOTA": 0.5767233731332109,
+          "DetA": 0.6828971130060116,
+          "AssA": 0.4903910714854578,
+          "MOTA": 0.8005191434133679,
+          "MOTP": 0.8418906917578817,
+          "IDF1": 0.6341008917875682,
+          "precision": 0.924737057778992,
+          "recall": 0.8786502271252433
+        },
+        "counts": {
+          "TP": 6770,
+          "FP": 551,
+          "FN": 935,
+          "IDSW": 51,
+          "Frag": 85
+        }
+      },
+      "v_2QhNRucNC7E_c017": {
+        "frames": 450,
+        "seconds": 46.828,
+        "fps": 9.61,
+        "detector": {
+          "TP": 6208,
+          "FP": 1148,
+          "FN": 414,
+          "duplicates": 89,
+          "crowded_gt": 916,
+          "crowded_matched": 711,
+          "detections": 7356,
+          "matched_iou_sum": 5250.374532950016,
+          "small_gt": 5348,
+          "small_matched": 4950,
+          "small_iou_sum": 4136.965552628304,
+          "medium_gt": 1223,
+          "medium_matched": 1209,
+          "medium_iou_sum": 1072.5357018702734,
+          "large_gt": 51,
+          "large_matched": 49,
+          "large_iou_sum": 40.873278451437514,
+          "precision": 0.843936922240348,
+          "recall": 0.9374811235276351,
+          "crowded_recall": 0.7762008733624454,
+          "mean_matched_iou": 0.8457433203849897,
+          "sizes": {
+            "small": {
+              "gt": 5348,
+              "tp": 4950,
+              "fn": 398,
+              "recall": 0.9255796559461481,
+              "mean_matched_iou": 0.8357506166925867
+            },
+            "medium": {
+              "gt": 1223,
+              "tp": 1209,
+              "fn": 14,
+              "recall": 0.9885527391659853,
+              "mean_matched_iou": 0.8871263042764875
+            },
+            "large": {
+              "gt": 51,
+              "tp": 49,
+              "fn": 2,
+              "recall": 0.9607843137254902,
+              "mean_matched_iou": 0.8341485398252554
+            }
+          }
+        },
+        "person_ids": 54,
+        "short_lived": 6,
+        "gaps": 41,
+        "ids_with_gaps": 22,
+        "input_shapes_nchw": [
+          [
+            1,
+            3,
+            384,
+            640
+          ]
+        ],
+        "model_stride": 32,
+        "rect": true,
+        "peak_working_set_bytes": 441647104,
+        "inference_latency_ms": {
+          "frames": 450,
+          "mean": 79.76422933447692,
+          "median": 60.7149499701336,
+          "p95": 123.91169006004927
+        },
+        "scores_fraction": {
+          "HOTA": 0.5786133266509293,
+          "DetA": 0.6884116453851754,
+          "AssA": 0.4880573604557568,
+          "MOTA": 0.7795228027786167,
+          "MOTP": 0.8523090917440149,
+          "IDF1": 0.655385566373049,
+          "precision": 0.9129746835443038,
+          "recall": 0.8713379643612201
+        },
+        "counts": {
+          "TP": 5770,
+          "FP": 550,
+          "FN": 852,
+          "IDSW": 58,
+          "Frag": 110
+        }
+      }
+    },
+    "E05-A": {
+      "v_ITo3sCnpw_k_c010": {
+        "frames": 560,
+        "seconds": 124.953,
+        "fps": 4.482,
+        "detector": {
+          "TP": 7374,
+          "FP": 1380,
+          "FN": 331,
+          "duplicates": 14,
+          "crowded_gt": 890,
+          "crowded_matched": 739,
+          "detections": 8754,
+          "matched_iou_sum": 6380.677878426333,
+          "small_gt": 5535,
+          "small_matched": 5216,
+          "small_iou_sum": 4440.381497962801,
+          "medium_gt": 2021,
+          "medium_matched": 2010,
+          "medium_iou_sum": 1807.4800254522077,
+          "large_gt": 149,
+          "large_matched": 148,
+          "large_iou_sum": 132.81635501132442,
+          "precision": 0.8423577793008911,
+          "recall": 0.9570408825438027,
+          "crowded_recall": 0.8303370786516854,
+          "mean_matched_iou": 0.8652939894801103,
+          "sizes": {
+            "small": {
+              "gt": 5535,
+              "tp": 5216,
+              "fn": 319,
+              "recall": 0.9423667570009033,
+              "mean_matched_iou": 0.8513001338118867
+            },
+            "medium": {
+              "gt": 2021,
+              "tp": 2010,
+              "fn": 11,
+              "recall": 0.9945571499257794,
+              "mean_matched_iou": 0.8992437937573172
+            },
+            "large": {
+              "gt": 149,
+              "tp": 148,
+              "fn": 1,
+              "recall": 0.9932885906040269,
+              "mean_matched_iou": 0.8974078041305704
+            }
+          }
+        },
+        "person_ids": 49,
+        "short_lived": 2,
+        "gaps": 18,
+        "ids_with_gaps": 12,
+        "input_shapes_nchw": [
+          [
+            1,
+            3,
+            544,
+            960
+          ]
+        ],
+        "model_stride": 32,
+        "rect": true,
+        "peak_working_set_bytes": 475643904,
+        "inference_latency_ms": {
+          "frames": 560,
+          "mean": 186.08577893340095,
+          "median": 179.64764998760074,
+          "p95": 226.8121601548045
+        },
+        "scores_fraction": {
+          "HOTA": 0.667319976335445,
+          "DetA": 0.7375701714815651,
+          "AssA": 0.6059007650052617,
+          "MOTA": 0.8350421804023361,
+          "MOTP": 0.8675767490380867,
+          "IDF1": 0.7429236138037999,
+          "precision": 0.9160767151499549,
+          "recall": 0.9236859182349124
+        },
+        "counts": {
+          "TP": 7117,
+          "FP": 652,
+          "FN": 588,
+          "IDSW": 31,
+          "Frag": 70
+        }
+      },
+      "v_2QhNRucNC7E_c017": {
+        "frames": 450,
+        "seconds": 105.655,
+        "fps": 4.259,
+        "detector": {
+          "TP": 6356,
+          "FP": 1318,
+          "FN": 266,
+          "duplicates": 38,
+          "crowded_gt": 916,
+          "crowded_matched": 771,
+          "detections": 7674,
+          "matched_iou_sum": 5581.834026748971,
+          "small_gt": 5348,
+          "small_matched": 5099,
+          "small_iou_sum": 4431.7893584861185,
+          "medium_gt": 1223,
+          "medium_matched": 1207,
+          "medium_iou_sum": 1105.816688882148,
+          "large_gt": 51,
+          "large_matched": 50,
+          "large_iou_sum": 44.22797938070471,
+          "precision": 0.8282512379463122,
+          "recall": 0.959830866807611,
+          "crowded_recall": 0.8417030567685589,
+          "mean_matched_iou": 0.8781991860838533,
+          "sizes": {
+            "small": {
+              "gt": 5348,
+              "tp": 5099,
+              "fn": 249,
+              "recall": 0.9534405385190725,
+              "mean_matched_iou": 0.8691487269045143
+            },
+            "medium": {
+              "gt": 1223,
+              "tp": 1207,
+              "fn": 16,
+              "recall": 0.9869174161896974,
+              "mean_matched_iou": 0.916169584823652
+            },
+            "large": {
+              "gt": 51,
+              "tp": 50,
+              "fn": 1,
+              "recall": 0.9803921568627451,
+              "mean_matched_iou": 0.8845595876140941
+            }
+          }
+        },
+        "person_ids": 53,
+        "short_lived": 6,
+        "gaps": 24,
+        "ids_with_gaps": 19,
+        "input_shapes_nchw": [
+          [
+            1,
+            3,
+            544,
+            960
+          ]
+        ],
+        "model_stride": 32,
+        "rect": true,
+        "peak_working_set_bytes": 477515776,
+        "inference_latency_ms": {
+          "frames": 450,
+          "mean": 195.92969200056461,
+          "median": 186.390700051561,
+          "p95": 248.6046601785347
+        },
+        "scores_fraction": {
+          "HOTA": 0.6317609098517373,
+          "DetA": 0.7450172418111549,
+          "AssA": 0.5367525082880538,
+          "MOTA": 0.8261854424645122,
+          "MOTP": 0.8829441621397632,
+          "IDF1": 0.6955535390199638,
+          "precision": 0.9179036655558922,
+          "recall": 0.9151313802476593
+        },
+        "counts": {
+          "TP": 6060,
+          "FP": 542,
+          "FN": 562,
+          "IDSW": 47,
+          "Frag": 71
+        }
+      }
+    },
+    "E05-B": {
+      "v_ITo3sCnpw_k_c010": {
+        "frames": 560,
+        "seconds": 202.756,
+        "fps": 2.762,
+        "detector": {
+          "TP": 7440,
+          "FP": 3369,
+          "FN": 265,
+          "duplicates": 23,
+          "crowded_gt": 890,
+          "crowded_matched": 789,
+          "detections": 10809,
+          "matched_iou_sum": 6499.976046628895,
+          "small_gt": 5535,
+          "small_matched": 5282,
+          "small_iou_sum": 4551.0889050920105,
+          "medium_gt": 2021,
+          "medium_matched": 2010,
+          "medium_iou_sum": 1816.2669378167786,
+          "large_gt": 149,
+          "large_matched": 148,
+          "large_iou_sum": 132.62020372010673,
+          "precision": 0.6883152928115459,
+          "recall": 0.9656067488643738,
+          "crowded_recall": 0.8865168539325843,
+          "mean_matched_iou": 0.8736526944393677,
+          "sizes": {
+            "small": {
+              "gt": 5535,
+              "tp": 5282,
+              "fn": 253,
+              "recall": 0.9542908762420957,
+              "mean_matched_iou": 0.8616222841900815
+            },
+            "medium": {
+              "gt": 2021,
+              "tp": 2010,
+              "fn": 11,
+              "recall": 0.9945571499257794,
+              "mean_matched_iou": 0.903615391948646
+            },
+            "large": {
+              "gt": 149,
+              "tp": 148,
+              "fn": 1,
+              "recall": 0.9932885906040269,
+              "mean_matched_iou": 0.8960824575682887
+            }
+          }
+        },
+        "person_ids": 63,
+        "short_lived": 3,
+        "gaps": 28,
+        "ids_with_gaps": 15,
+        "input_shapes_nchw": [
+          [
+            1,
+            3,
+            736,
+            1280
+          ]
+        ],
+        "model_stride": 32,
+        "rect": true,
+        "peak_working_set_bytes": 505888768,
+        "inference_latency_ms": {
+          "frames": 560,
+          "mean": 321.0220948198444,
+          "median": 319.49989998247474,
+          "p95": 381.43802994163707
+        },
+        "scores_fraction": {
+          "HOTA": 0.662219480251426,
+          "DetA": 0.7259272965105102,
+          "AssA": 0.6054410904464909,
+          "MOTA": 0.8024659312134977,
+          "MOTP": 0.8747045439582128,
+          "IDF1": 0.7385150235907624,
+          "precision": 0.8695703915268357,
+          "recall": 0.9483452303698897
+        },
+        "counts": {
+          "TP": 7307,
+          "FP": 1096,
+          "FN": 398,
+          "IDSW": 28,
+          "Frag": 64
+        }
+      },
+      "v_2QhNRucNC7E_c017": {
+        "frames": 450,
+        "seconds": 152.771,
+        "fps": 2.946,
+        "detector": {
+          "TP": 6417,
+          "FP": 2422,
+          "FN": 205,
+          "duplicates": 27,
+          "crowded_gt": 916,
+          "crowded_matched": 802,
+          "detections": 8839,
+          "matched_iou_sum": 5735.425592624142,
+          "small_gt": 5348,
+          "small_matched": 5153,
+          "small_iou_sum": 4565.107706579841,
+          "medium_gt": 1223,
+          "medium_matched": 1213,
+          "medium_iou_sum": 1125.7405856199055,
+          "large_gt": 51,
+          "large_matched": 51,
+          "large_iou_sum": 44.57730042439546,
+          "precision": 0.7259871026134178,
+          "recall": 0.9690425853216551,
+          "crowded_recall": 0.8755458515283843,
+          "mean_matched_iou": 0.8937861294411941,
+          "sizes": {
+            "small": {
+              "gt": 5348,
+              "tp": 5153,
+              "fn": 195,
+              "recall": 0.9635377711293942,
+              "mean_matched_iou": 0.8859126152881508
+            },
+            "medium": {
+              "gt": 1223,
+              "tp": 1213,
+              "fn": 10,
+              "recall": 0.9918233851185609,
+              "mean_matched_iou": 0.9280631373618347
+            },
+            "large": {
+              "gt": 51,
+              "tp": 51,
+              "fn": 0,
+              "recall": 1.0,
+              "mean_matched_iou": 0.8740647142038326
+            }
+          }
+        },
+        "person_ids": 45,
+        "short_lived": 2,
+        "gaps": 28,
+        "ids_with_gaps": 15,
+        "input_shapes_nchw": [
+          [
+            1,
+            3,
+            736,
+            1280
+          ]
+        ],
+        "model_stride": 32,
+        "rect": true,
+        "peak_working_set_bytes": 490426368,
+        "inference_latency_ms": {
+          "frames": 450,
+          "mean": 297.0647026681238,
+          "median": 296.73609999008477,
+          "p95": 337.65186993405223
+        },
+        "scores_fraction": {
+          "HOTA": 0.6532916125014008,
+          "DetA": 0.7646495073730749,
+          "AssA": 0.558993608355232,
+          "MOTA": 0.8302627604953187,
+          "MOTP": 0.8974420496387863,
+          "IDF1": 0.7132429614181439,
+          "precision": 0.9063786008230452,
+          "recall": 0.9312896405919662
+        },
+        "counts": {
+          "TP": 6167,
+          "FP": 637,
+          "FN": 455,
+          "IDSW": 32,
+          "Frag": 68
+        }
+      }
+    }
+  },
+  "combined": {
+    "E03-C": {
+      "scores_fraction": {
+        "HOTA": 0.5776047130093623,
+        "DetA": 0.6853647990300563,
+        "AssA": 0.4892945563475685,
+        "MOTA": 0.7908145459621694,
+        "MOTP": 0.8466844850529366,
+        "IDF1": 0.6439502288329519,
+        "precision": 0.9192874422696283,
+        "recall": 0.8752704683464787
+      },
+      "counts": {
+        "TP": 12540,
+        "FP": 1101,
+        "FN": 1787,
+        "IDSW": 109,
+        "Frag": 195
+      },
+      "detector": {
+        "TP": 13426,
+        "FP": 2158,
+        "FN": 901,
+        "duplicates": 114,
+        "crowded_gt": 1806,
+        "crowded_matched": 1366,
+        "detections": 15584,
+        "matched_iou_sum": 11290.86216174964,
+        "small_gt": 10883,
+        "small_matched": 10013,
+        "small_iou_sum": 8288.27318274045,
+        "medium_gt": 3244,
+        "medium_matched": 3217,
+        "medium_iou_sum": 2834.663192189907,
+        "large_gt": 200,
+        "large_matched": 196,
+        "large_iou_sum": 167.92578681928137,
+        "precision": 0.8615246406570842,
+        "recall": 0.9371117470510225,
+        "crowded_recall": 0.7563676633444075,
+        "mean_matched_iou": 0.8409699211790287,
+        "sizes": {
+          "small": {
+            "gt": 10883,
+            "tp": 10013,
+            "fn": 870,
+            "recall": 0.9200588073141597,
+            "mean_matched_iou": 0.8277512416598871
+          },
+          "medium": {
+            "gt": 3244,
+            "tp": 3217,
+            "fn": 27,
+            "recall": 0.9916769420468557,
+            "mean_matched_iou": 0.8811511321696944
+          },
+          "large": {
+            "gt": 200,
+            "tp": 196,
+            "fn": 4,
+            "recall": 0.98,
+            "mean_matched_iou": 0.8567642184657213
+          }
+        }
+      },
+      "seconds": 130.476,
+      "fps": 7.740887212974034,
+      "person_ids": 108,
+      "short_lived": 7,
+      "gaps": 66,
+      "ids_with_gaps": 35,
+      "inference_latency_ms": {
+        "frames": 1010,
+        "mean": 101.35112643440134,
+        "median": 108.21679991204292,
+        "p95": 151.717895118054
+      },
+      "peak_working_set_bytes": 443039744
+    },
+    "E05-A": {
+      "scores_fraction": {
+        "HOTA": 0.6512775005029108,
+        "DetA": 0.7408156759901005,
+        "AssA": 0.5740998718274009,
+        "MOTA": 0.8309485586654568,
+        "MOTP": 0.8746441030182157,
+        "IDF1": 0.721095546727995,
+        "precision": 0.9169160114118712,
+        "recall": 0.919731974593425
+      },
+      "counts": {
+        "TP": 13177,
+        "FP": 1194,
+        "FN": 1150,
+        "IDSW": 78,
+        "Frag": 141
+      },
+      "detector": {
+        "TP": 13730,
+        "FP": 2698,
+        "FN": 597,
+        "duplicates": 52,
+        "crowded_gt": 1806,
+        "crowded_matched": 1510,
+        "detections": 16428,
+        "matched_iou_sum": 11962.511905175304,
+        "small_gt": 10883,
+        "small_matched": 10315,
+        "small_iou_sum": 8872.17085644892,
+        "medium_gt": 3244,
+        "medium_matched": 3217,
+        "medium_iou_sum": 2913.296714334356,
+        "large_gt": 200,
+        "large_matched": 198,
+        "large_iou_sum": 177.04433439202913,
+        "precision": 0.8357682006330655,
+        "recall": 0.9583304250715432,
+        "crowded_recall": 0.8361018826135105,
+        "mean_matched_iou": 0.871268164979993,
+        "sizes": {
+          "small": {
+            "gt": 10883,
+            "tp": 10315,
+            "fn": 568,
+            "recall": 0.9478085086832675,
+            "mean_matched_iou": 0.8601232046969385
+          },
+          "medium": {
+            "gt": 3244,
+            "tp": 3217,
+            "fn": 27,
+            "recall": 0.9916769420468557,
+            "mean_matched_iou": 0.9055942537564052
+          },
+          "large": {
+            "gt": 200,
+            "tp": 198,
+            "fn": 2,
+            "recall": 0.99,
+            "mean_matched_iou": 0.8941633050102481
+          }
+        }
+      },
+      "seconds": 230.608,
+      "fps": 4.379726635676126,
+      "person_ids": 102,
+      "short_lived": 8,
+      "gaps": 42,
+      "ids_with_gaps": 31,
+      "inference_latency_ms": {
+        "frames": 1010,
+        "mean": 190.47168079500852,
+        "median": 181.7887999350205,
+        "p95": 238.27769001945853
+      },
+      "peak_working_set_bytes": 477515776
+    },
+    "E05-B": {
+      "scores_fraction": {
+        "HOTA": 0.6584919672962295,
+        "DetA": 0.743037589419545,
+        "AssA": 0.5847424574541215,
+        "MOTA": 0.8153137432819153,
+        "MOTP": 0.8851114162702283,
+        "IDF1": 0.7270264779576082,
+        "precision": 0.8860393239955284,
+        "recall": 0.94046206463321
+      },
+      "counts": {
+        "TP": 13474,
+        "FP": 1733,
+        "FN": 853,
+        "IDSW": 60,
+        "Frag": 132
+      },
+      "detector": {
+        "TP": 13857,
+        "FP": 5791,
+        "FN": 470,
+        "duplicates": 50,
+        "crowded_gt": 1806,
+        "crowded_matched": 1591,
+        "detections": 19648,
+        "matched_iou_sum": 12235.401639253038,
+        "small_gt": 10883,
+        "small_matched": 10435,
+        "small_iou_sum": 9116.19661167185,
+        "medium_gt": 3244,
+        "medium_matched": 3223,
+        "medium_iou_sum": 2942.007523436684,
+        "large_gt": 200,
+        "large_matched": 199,
+        "large_iou_sum": 177.1975041445022,
+        "precision": 0.7052626221498371,
+        "recall": 0.9671948070077476,
+        "crowded_recall": 0.8809523809523809,
+        "mean_matched_iou": 0.8829762314536362,
+        "sizes": {
+          "small": {
+            "gt": 10883,
+            "tp": 10435,
+            "fn": 448,
+            "recall": 0.9588348800882109,
+            "mean_matched_iou": 0.8736173082579636
+          },
+          "medium": {
+            "gt": 3244,
+            "tp": 3223,
+            "fn": 21,
+            "recall": 0.9935265104808878,
+            "mean_matched_iou": 0.9128164826052386
+          },
+          "large": {
+            "gt": 200,
+            "tp": 199,
+            "fn": 1,
+            "recall": 0.995,
+            "mean_matched_iou": 0.8904397193191066
+          }
+        }
+      },
+      "seconds": 355.527,
+      "fps": 2.840853156019093,
+      "person_ids": 108,
+      "short_lived": 5,
+      "gaps": 56,
+      "ids_with_gaps": 30,
+      "inference_latency_ms": {
+        "frames": 1010,
+        "mean": 310.3480092076917,
+        "median": 308.40584996622056,
+        "p95": 369.145740091335
+      },
+      "peak_working_set_bytes": 505888768
+    }
+  },
+  "size_bins_px2": {
+    "small": [
+      0,
+      4096
+    ],
+    "medium": [
+      4096,
+      9216
+    ],
+    "large": [
+      9216,
+      null
+    ]
+  },
+  "reviewed_cases": {
+    "small_player_recovery": {
+      "sequence": "v_2QhNRucNC7E_c017",
+      "frame": 380,
+      "rank": [
+        5,
+        -3
+      ],
+      "counts": {
+        "E03-C": {
+          "TP": 7,
+          "FP": 1,
+          "FN": 10,
+          "duplicates": 0,
+          "crowded_gt": 3,
+          "crowded_matched": 1,
+          "detections": 8,
+          "small_gt": 11,
+          "small_matched": 1,
+          "medium_gt": 6,
+          "medium_matched": 6,
+          "large_gt": 0,
+          "large_matched": 0
+        },
+        "E05-B": {
+          "TP": 11,
+          "FP": 4,
+          "FN": 6,
+          "duplicates": 0,
+          "crowded_gt": 3,
+          "crowded_matched": 1,
+          "detections": 15,
+          "small_gt": 11,
+          "small_matched": 6,
+          "medium_gt": 6,
+          "medium_matched": 5,
+          "large_gt": 0,
+          "large_matched": 0
+        }
+      }
+    },
+    "additional_false_positives": {
+      "sequence": "v_2QhNRucNC7E_c017",
+      "frame": 334,
+      "rank": [
+        17,
+        0
+      ],
+      "counts": {
+        "E03-C": {
+          "TP": 14,
+          "FP": 3,
+          "FN": 0,
+          "duplicates": 0,
+          "crowded_gt": 4,
+          "crowded_matched": 4,
+          "detections": 17,
+          "small_gt": 6,
+          "small_matched": 6,
+          "medium_gt": 7,
+          "medium_matched": 7,
+          "large_gt": 1,
+          "large_matched": 1
+        },
+        "E05-B": {
+          "TP": 14,
+          "FP": 20,
+          "FN": 0,
+          "duplicates": 0,
+          "crowded_gt": 4,
+          "crowded_matched": 4,
+          "detections": 34,
+          "small_gt": 6,
+          "small_matched": 6,
+          "medium_gt": 7,
+          "medium_matched": 7,
+          "large_gt": 1,
+          "large_matched": 1
+        }
+      }
+    }
+  }
+}

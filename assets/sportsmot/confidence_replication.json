@@ -1,0 +1,268 @@
+{
+  "frames": {
+    "v_ITo3sCnpw_k_c010": 560,
+    "v_2QhNRucNC7E_c017": 450
+  },
+  "sequences": {
+    "v_ITo3sCnpw_k_c010": {
+      "e00": {
+        "scores_fraction": {
+          "HOTA": 0.5556805758785699,
+          "DetA": 0.6577385700588344,
+          "AssA": 0.4726894989678631,
+          "MOTA": 0.7623621025308241,
+          "MOTP": 0.8452117603735224,
+          "IDF1": 0.5868140868140869,
+          "precision": 0.9288901684180222,
+          "recall": 0.8375081116158338
+        },
+        "counts": {
+          "TP": 6453,
+          "FP": 494,
+          "FN": 1252,
+          "IDSW": 85,
+          "Frag": 128
+        },
+        "fps": 4.987,
+        "seconds": 112.301,
+        "bands": {
+          "all": {
+            "high": 7578,
+            "low": 0,
+            "low_with_id": 0,
+            "other": 0
+          },
+          "person": {
+            "high": 7488,
+            "low": 0,
+            "low_with_id": 0,
+            "other": 0
+          },
+          "sports ball": {
+            "high": 90,
+            "low": 0,
+            "low_with_id": 0,
+            "other": 0
+          }
+        },
+        "gt_boxes": 7705,
+        "gt_ids": 20
+      },
+      "e01": {
+        "scores_fraction": {
+          "HOTA": 0.5559003493622806,
+          "DetA": 0.6639379096568159,
+          "AssA": 0.4688239002173997,
+          "MOTA": 0.7697598961713173,
+          "MOTP": 0.8441142991395981,
+          "IDF1": 0.5855245323936026,
+          "precision": 0.9266770670826833,
+          "recall": 0.8480207657365347
+        },
+        "counts": {
+          "TP": 6534,
+          "FP": 517,
+          "FN": 1171,
+          "IDSW": 86,
+          "Frag": 113
+        },
+        "fps": 5.256,
+        "seconds": 106.553,
+        "bands": {
+          "all": {
+            "high": 7578,
+            "low": 812,
+            "low_with_id": 94,
+            "other": 0
+          },
+          "person": {
+            "high": 7488,
+            "low": 740,
+            "low_with_id": 94,
+            "other": 0
+          },
+          "sports ball": {
+            "high": 90,
+            "low": 72,
+            "low_with_id": 0,
+            "other": 0
+          }
+        },
+        "gt_boxes": 7705,
+        "gt_ids": 20
+      }
+    },
+    "v_2QhNRucNC7E_c017": {
+      "e00": {
+        "scores_fraction": {
+          "HOTA": 0.5082178012703796,
+          "DetA": 0.6669633286535055,
+          "AssA": 0.389155914010361,
+          "MOTA": 0.7470552703110843,
+          "MOTP": 0.858892834855766,
+          "IDF1": 0.5269603944647686,
+          "precision": 0.9235551075268817,
+          "recall": 0.8301117487163999
+        },
+        "counts": {
+          "TP": 5497,
+          "FP": 455,
+          "FN": 1125,
+          "IDSW": 95,
+          "Frag": 133
+        },
+        "fps": 4.853,
+        "seconds": 92.717,
+        "bands": {
+          "all": {
+            "high": 6593,
+            "low": 0,
+            "low_with_id": 0,
+            "other": 0
+          },
+          "person": {
+            "high": 6562,
+            "low": 0,
+            "low_with_id": 0,
+            "other": 0
+          },
+          "sports ball": {
+            "high": 31,
+            "low": 0,
+            "low_with_id": 0,
+            "other": 0
+          }
+        },
+        "gt_boxes": 6622,
+        "gt_ids": 21
+      },
+      "e01": {
+        "scores_fraction": {
+          "HOTA": 0.5111701888632386,
+          "DetA": 0.6732733567833472,
+          "AssA": 0.39018731250889194,
+          "MOTA": 0.7565690123829659,
+          "MOTP": 0.8571049144705559,
+          "IDF1": 0.5328069482826687,
+          "precision": 0.9217276187324177,
+          "recall": 0.841135608577469
+        },
+        "counts": {
+          "TP": 5570,
+          "FP": 473,
+          "FN": 1052,
+          "IDSW": 87,
+          "Frag": 124
+        },
+        "fps": 5.28,
+        "seconds": 85.232,
+        "bands": {
+          "all": {
+            "high": 6593,
+            "low": 867,
+            "low_with_id": 68,
+            "other": 0
+          },
+          "person": {
+            "high": 6562,
+            "low": 794,
+            "low_with_id": 68,
+            "other": 0
+          },
+          "sports ball": {
+            "high": 31,
+            "low": 73,
+            "low_with_id": 0,
+            "other": 0
+          }
+        },
+        "gt_boxes": 6622,
+        "gt_ids": 21
+      }
+    }
+  },
+  "combined": {
+    "e00": {
+      "seconds": 205.018,
+      "bands": {
+        "all": {
+          "high": 14171,
+          "low": 0,
+          "low_with_id": 0,
+          "other": 0
+        },
+        "person": {
+          "high": 14050,
+          "low": 0,
+          "low_with_id": 0,
+          "other": 0
+        },
+        "sports ball": {
+          "high": 121,
+          "low": 0,
+          "low_with_id": 0,
+          "other": 0
+        }
+      },
+      "scores_fraction": {
+        "HOTA": 0.5343668963067056,
+        "DetA": 0.6618957241350305,
+        "AssA": 0.43386759183853885,
+        "MOTA": 0.7552872199343896,
+        "MOTP": 0.8515050546353544,
+        "IDF1": 0.5591713802982443,
+        "precision": 0.9264284053027366,
+        "recall": 0.8340894813987576
+      },
+      "counts": {
+        "TP": 11950,
+        "FP": 949,
+        "FN": 2377,
+        "IDSW": 180,
+        "Frag": 261
+      },
+      "fps": 4.926396706630637
+    },
+    "e01": {
+      "seconds": 191.785,
+      "bands": {
+        "all": {
+          "high": 14171,
+          "low": 1679,
+          "low_with_id": 162,
+          "other": 0
+        },
+        "person": {
+          "high": 14050,
+          "low": 1534,
+          "low_with_id": 162,
+          "other": 0
+        },
+        "sports ball": {
+          "high": 121,
+          "low": 145,
+          "low_with_id": 0,
+          "other": 0
+        }
+      },
+      "scores_fraction": {
+        "HOTA": 0.5357853440435975,
+        "DetA": 0.668152866978114,
+        "AssA": 0.43227781798437803,
+        "MOTA": 0.7636630138898584,
+        "MOTP": 0.8500923004113624,
+        "IDF1": 0.5611757412202326,
+        "precision": 0.924392851687796,
+        "recall": 0.8448384169749424
+      },
+      "counts": {
+        "TP": 12104,
+        "FP": 990,
+        "FN": 2223,
+        "IDSW": 173,
+        "Frag": 237
+      },
+      "fps": 5.266313841019892
+    }
+  }
+}

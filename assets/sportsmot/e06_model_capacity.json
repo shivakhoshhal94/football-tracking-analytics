@@ -1,0 +1,1484 @@
+{
+  "imgsz": {
+    "E03-C": 640,
+    "E05-A": 960,
+    "E06-A": 960,
+    "E06-B": 640
+  },
+  "eval_iou": 0.5,
+  "crowd_iou": 0.1,
+  "detector": {
+    "ultralytics": "8.4.227",
+    "model": {
+      "E03-C": "yolo11n.pt",
+      "E05-A": "yolo11n.pt",
+      "E06-A": "yolo11s.pt",
+      "E06-B": "yolo11s.pt"
+    },
+    "imgsz": {
+      "E03-C": 640,
+      "E05-A": 960,
+      "E06-A": 960,
+      "E06-B": 640
+    },
+    "conf": 0.1,
+    "classes": [
+      0,
+      32
+    ],
+    "agnostic_nms": false,
+    "multi_label": false,
+    "max_nms": 30000,
+    "max_det": 300
+  },
+  "tracker": {
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer": 30,
+    "match_thresh": 0.9,
+    "fuse_score": true
+  },
+  "frames": {
+    "v_ITo3sCnpw_k_c010": 560,
+    "v_2QhNRucNC7E_c017": 450
+  },
+  "per_sequence": {
+    "E03-C": {
+      "v_ITo3sCnpw_k_c010": {
+        "frames": 560,
+        "seconds": 83.648,
+        "fps": 6.695,
+        "detector": {
+          "TP": 7218,
+          "FP": 1010,
+          "FN": 487,
+          "duplicates": 25,
+          "crowded_gt": 890,
+          "crowded_matched": 655,
+          "detections": 8228,
+          "matched_iou_sum": 6040.487628799624,
+          "small_gt": 5535,
+          "small_matched": 5063,
+          "small_iou_sum": 4151.3076301121455,
+          "medium_gt": 2021,
+          "medium_matched": 2008,
+          "medium_iou_sum": 1762.1274903196338,
+          "large_gt": 149,
+          "large_matched": 147,
+          "large_iou_sum": 127.05250836784384,
+          "precision": 0.8772484200291687,
+          "recall": 0.9367942894224529,
+          "crowded_recall": 0.7359550561797753,
+          "mean_matched_iou": 0.8368644539761186,
+          "sizes": {
+            "small": {
+              "gt": 5535,
+              "tp": 5063,
+              "fn": 472,
+              "recall": 0.9147244805781392,
+              "mean_matched_iou": 0.819930402945318
+            },
+            "medium": {
+              "gt": 2021,
+              "tp": 2008,
+              "fn": 13,
+              "recall": 0.9935675408213755,
+              "mean_matched_iou": 0.8775535310356742
+            },
+            "large": {
+              "gt": 149,
+              "tp": 147,
+              "fn": 2,
+              "recall": 0.9865771812080537,
+              "mean_matched_iou": 0.8643027780125432
+            }
+          }
+        },
+        "person_ids": 54,
+        "short_lived": 1,
+        "gaps": 25,
+        "ids_with_gaps": 13,
+        "input_shapes_nchw": [
+          [
+            1,
+            3,
+            384,
+            640
+          ]
+        ],
+        "model_stride": 32,
+        "rect": true,
+        "peak_working_set_bytes": 443039744,
+        "inference_latency_ms": {
+          "frames": 560,
+          "mean": 118.69774017541204,
+          "median": 110.49754999112338,
+          "p95": 165.2355049503967
+        },
+        "scores_fraction": {
+          "HOTA": 0.5767233731332109,
+          "DetA": 0.6828971130060116,
+          "AssA": 0.4903910714854578,
+          "MOTA": 0.8005191434133679,
+          "MOTP": 0.8418906917578817,
+          "IDF1": 0.6341008917875682,
+          "precision": 0.924737057778992,
+          "recall": 0.8786502271252433
+        },
+        "counts": {
+          "TP": 6770,
+          "FP": 551,
+          "FN": 935,
+          "IDSW": 51,
+          "Frag": 85
+        }
+      },
+      "v_2QhNRucNC7E_c017": {
+        "frames": 450,
+        "seconds": 46.828,
+        "fps": 9.61,
+        "detector": {
+          "TP": 6208,
+          "FP": 1148,
+          "FN": 414,
+          "duplicates": 89,
+          "crowded_gt": 916,
+          "crowded_matched": 711,
+          "detections": 7356,
+          "matched_iou_sum": 5250.374532950016,
+          "small_gt": 5348,
+          "small_matched": 4950,
+          "small_iou_sum": 4136.965552628304,
+          "medium_gt": 1223,
+          "medium_matched": 1209,
+          "medium_iou_sum": 1072.5357018702734,
+          "large_gt": 51,
+          "large_matched": 49,
+          "large_iou_sum": 40.873278451437514,
+          "precision": 0.843936922240348,
+          "recall": 0.9374811235276351,
+          "crowded_recall": 0.7762008733624454,
+          "mean_matched_iou": 0.8457433203849897,
+          "sizes": {
+            "small": {
+              "gt": 5348,
+              "tp": 4950,
+              "fn": 398,
+              "recall": 0.9255796559461481,
+              "mean_matched_iou": 0.8357506166925867
+            },
+            "medium": {
+              "gt": 1223,
+              "tp": 1209,
+              "fn": 14,
+              "recall": 0.9885527391659853,
+              "mean_matched_iou": 0.8871263042764875
+            },
+            "large": {
+              "gt": 51,
+              "tp": 49,
+              "fn": 2,
+              "recall": 0.9607843137254902,
+              "mean_matched_iou": 0.8341485398252554
+            }
+          }
+        },
+        "person_ids": 54,
+        "short_lived": 6,
+        "gaps": 41,
+        "ids_with_gaps": 22,
+        "input_shapes_nchw": [
+          [
+            1,
+            3,
+            384,
+            640
+          ]
+        ],
+        "model_stride": 32,
+        "rect": true,
+        "peak_working_set_bytes": 441647104,
+        "inference_latency_ms": {
+          "frames": 450,
+          "mean": 79.76422933447692,
+          "median": 60.7149499701336,
+          "p95": 123.91169006004927
+        },
+        "scores_fraction": {
+          "HOTA": 0.5786133266509293,
+          "DetA": 0.6884116453851754,
+          "AssA": 0.4880573604557568,
+          "MOTA": 0.7795228027786167,
+          "MOTP": 0.8523090917440149,
+          "IDF1": 0.655385566373049,
+          "precision": 0.9129746835443038,
+          "recall": 0.8713379643612201
+        },
+        "counts": {
+          "TP": 5770,
+          "FP": 550,
+          "FN": 852,
+          "IDSW": 58,
+          "Frag": 110
+        }
+      }
+    },
+    "E05-A": {
+      "v_ITo3sCnpw_k_c010": {
+        "frames": 560,
+        "seconds": 124.953,
+        "fps": 4.482,
+        "detector": {
+          "TP": 7374,
+          "FP": 1380,
+          "FN": 331,
+          "duplicates": 14,
+          "crowded_gt": 890,
+          "crowded_matched": 739,
+          "detections": 8754,
+          "matched_iou_sum": 6380.677878426333,
+          "small_gt": 5535,
+          "small_matched": 5216,
+          "small_iou_sum": 4440.381497962801,
+          "medium_gt": 2021,
+          "medium_matched": 2010,
+          "medium_iou_sum": 1807.4800254522077,
+          "large_gt": 149,
+          "large_matched": 148,
+          "large_iou_sum": 132.81635501132442,
+          "precision": 0.8423577793008911,
+          "recall": 0.9570408825438027,
+          "crowded_recall": 0.8303370786516854,
+          "mean_matched_iou": 0.8652939894801103,
+          "sizes": {
+            "small": {
+              "gt": 5535,
+              "tp": 5216,
+              "fn": 319,
+              "recall": 0.9423667570009033,
+              "mean_matched_iou": 0.8513001338118867
+            },
+            "medium": {
+              "gt": 2021,
+              "tp": 2010,
+              "fn": 11,
+              "recall": 0.9945571499257794,
+              "mean_matched_iou": 0.8992437937573172
+            },
+            "large": {
+              "gt": 149,
+              "tp": 148,
+              "fn": 1,
+              "recall": 0.9932885906040269,
+              "mean_matched_iou": 0.8974078041305704
+            }
+          }
+        },
+        "person_ids": 49,
+        "short_lived": 2,
+        "gaps": 18,
+        "ids_with_gaps": 12,
+        "input_shapes_nchw": [
+          [
+            1,
+            3,
+            544,
+            960
+          ]
+        ],
+        "model_stride": 32,
+        "rect": true,
+        "peak_working_set_bytes": 475643904,
+        "inference_latency_ms": {
+          "frames": 560,
+          "mean": 186.08577893340095,
+          "median": 179.64764998760074,
+          "p95": 226.8121601548045
+        },
+        "scores_fraction": {
+          "HOTA": 0.667319976335445,
+          "DetA": 0.7375701714815651,
+          "AssA": 0.6059007650052617,
+          "MOTA": 0.8350421804023361,
+          "MOTP": 0.8675767490380867,
+          "IDF1": 0.7429236138037999,
+          "precision": 0.9160767151499549,
+          "recall": 0.9236859182349124
+        },
+        "counts": {
+          "TP": 7117,
+          "FP": 652,
+          "FN": 588,
+          "IDSW": 31,
+          "Frag": 70
+        }
+      },
+      "v_2QhNRucNC7E_c017": {
+        "frames": 450,
+        "seconds": 105.655,
+        "fps": 4.259,
+        "detector": {
+          "TP": 6356,
+          "FP": 1318,
+          "FN": 266,
+          "duplicates": 38,
+          "crowded_gt": 916,
+          "crowded_matched": 771,
+          "detections": 7674,
+          "matched_iou_sum": 5581.834026748971,
+          "small_gt": 5348,
+          "small_matched": 5099,
+          "small_iou_sum": 4431.7893584861185,
+          "medium_gt": 1223,
+          "medium_matched": 1207,
+          "medium_iou_sum": 1105.816688882148,
+          "large_gt": 51,
+          "large_matched": 50,
+          "large_iou_sum": 44.22797938070471,
+          "precision": 0.8282512379463122,
+          "recall": 0.959830866807611,
+          "crowded_recall": 0.8417030567685589,
+          "mean_matched_iou": 0.8781991860838533,
+          "sizes": {
+            "small": {
+              "gt": 5348,
+              "tp": 5099,
+              "fn": 249,
+              "recall": 0.9534405385190725,
+              "mean_matched_iou": 0.8691487269045143
+            },
+            "medium": {
+              "gt": 1223,
+              "tp": 1207,
+              "fn": 16,
+              "recall": 0.9869174161896974,
+              "mean_matched_iou": 0.916169584823652
+            },
+            "large": {
+              "gt": 51,
+              "tp": 50,
+              "fn": 1,
+              "recall": 0.9803921568627451,
+              "mean_matched_iou": 0.8845595876140941
+            }
+          }
+        },
+        "person_ids": 53,
+        "short_lived": 6,
+        "gaps": 24,
+        "ids_with_gaps": 19,
+        "input_shapes_nchw": [
+          [
+            1,
+            3,
+            544,
+            960
+          ]
+        ],
+        "model_stride": 32,
+        "rect": true,
+        "peak_working_set_bytes": 477515776,
+        "inference_latency_ms": {
+          "frames": 450,
+          "mean": 195.92969200056461,
+          "median": 186.390700051561,
+          "p95": 248.6046601785347
+        },
+        "scores_fraction": {
+          "HOTA": 0.6317609098517373,
+          "DetA": 0.7450172418111549,
+          "AssA": 0.5367525082880538,
+          "MOTA": 0.8261854424645122,
+          "MOTP": 0.8829441621397632,
+          "IDF1": 0.6955535390199638,
+          "precision": 0.9179036655558922,
+          "recall": 0.9151313802476593
+        },
+        "counts": {
+          "TP": 6060,
+          "FP": 542,
+          "FN": 562,
+          "IDSW": 47,
+          "Frag": 71
+        }
+      }
+    },
+    "E06-A": {
+      "v_ITo3sCnpw_k_c010": {
+        "frames": 560,
+        "seconds": 262.439,
+        "fps": 2.134,
+        "detector": {
+          "TP": 7449,
+          "FP": 1385,
+          "FN": 256,
+          "duplicates": 6,
+          "crowded_gt": 890,
+          "crowded_matched": 789,
+          "detections": 8834,
+          "matched_iou_sum": 6609.653613698012,
+          "small_gt": 5535,
+          "small_matched": 5286,
+          "small_iou_sum": 4620.642260080918,
+          "medium_gt": 2021,
+          "medium_matched": 2014,
+          "medium_iou_sum": 1852.9303999753724,
+          "large_gt": 149,
+          "large_matched": 149,
+          "large_iou_sum": 136.08095364172146,
+          "precision": 0.8432193796694589,
+          "recall": 0.9667748215444516,
+          "crowded_recall": 0.8865168539325843,
+          "mean_matched_iou": 0.8873209308226624,
+          "sizes": {
+            "small": {
+              "gt": 5535,
+              "tp": 5286,
+              "fn": 249,
+              "recall": 0.9550135501355014,
+              "mean_matched_iou": 0.8741283125389554
+            },
+            "medium": {
+              "gt": 2021,
+              "tp": 2014,
+              "fn": 7,
+              "recall": 0.9965363681345868,
+              "mean_matched_iou": 0.9200250248139883
+            },
+            "large": {
+              "gt": 149,
+              "tp": 149,
+              "fn": 0,
+              "recall": 1.0,
+              "mean_matched_iou": 0.9132949908840367
+            }
+          }
+        },
+        "person_ids": 45,
+        "short_lived": 4,
+        "gaps": 9,
+        "ids_with_gaps": 6,
+        "input_shapes_nchw": [
+          [
+            1,
+            3,
+            544,
+            960
+          ]
+        ],
+        "model_stride": 32,
+        "rect": true,
+        "peak_working_set_bytes": 562343936,
+        "inference_latency_ms": {
+          "frames": 560,
+          "mean": 428.27954053354915,
+          "median": 432.4921000516042,
+          "p95": 475.7159451488405
+        },
+        "scores_fraction": {
+          "HOTA": 0.7119103806306549,
+          "DetA": 0.7834713685428022,
+          "AssA": 0.6480086046836506,
+          "MOTA": 0.8668397144711226,
+          "MOTP": 0.8885754473146322,
+          "IDF1": 0.7844866142738484,
+          "precision": 0.9217216209413541,
+          "recall": 0.9505515898767034
+        },
+        "counts": {
+          "TP": 7324,
+          "FP": 622,
+          "FN": 381,
+          "IDSW": 23,
+          "Frag": 51
+        }
+      },
+      "v_2QhNRucNC7E_c017": {
+        "frames": 450,
+        "seconds": 217.889,
+        "fps": 2.065,
+        "detector": {
+          "TP": 6456,
+          "FP": 896,
+          "FN": 166,
+          "duplicates": 17,
+          "crowded_gt": 916,
+          "crowded_matched": 810,
+          "detections": 7352,
+          "matched_iou_sum": 5841.853779807947,
+          "small_gt": 5348,
+          "small_matched": 5190,
+          "small_iou_sum": 4653.386951670066,
+          "medium_gt": 1223,
+          "medium_matched": 1215,
+          "medium_iou_sum": 1141.948875280531,
+          "large_gt": 51,
+          "large_matched": 51,
+          "large_iou_sum": 46.517952857349606,
+          "precision": 0.8781284004352558,
+          "recall": 0.9749320446994866,
+          "crowded_recall": 0.8842794759825328,
+          "mean_matched_iou": 0.9048720228946634,
+          "sizes": {
+            "small": {
+              "gt": 5348,
+              "tp": 5190,
+              "fn": 158,
+              "recall": 0.9704562453253552,
+              "mean_matched_iou": 0.8966063490693769
+            },
+            "medium": {
+              "gt": 1223,
+              "tp": 1215,
+              "fn": 8,
+              "recall": 0.9934587080948487,
+              "mean_matched_iou": 0.9398756175148403
+            },
+            "large": {
+              "gt": 51,
+              "tp": 51,
+              "fn": 0,
+              "recall": 1.0,
+              "mean_matched_iou": 0.9121167226931295
+            }
+          }
+        },
+        "person_ids": 43,
+        "short_lived": 4,
+        "gaps": 18,
+        "ids_with_gaps": 10,
+        "input_shapes_nchw": [
+          [
+            1,
+            3,
+            544,
+            960
+          ]
+        ],
+        "model_stride": 32,
+        "rect": true,
+        "peak_working_set_bytes": 583143424,
+        "inference_latency_ms": {
+          "frames": 450,
+          "mean": 438.11686444148006,
+          "median": 439.38160000834614,
+          "p95": 485.28656003763894
+        },
+        "scores_fraction": {
+          "HOTA": 0.6950150053548517,
+          "DetA": 0.7958317109115941,
+          "AssA": 0.6078265865161263,
+          "MOTA": 0.8588039867109635,
+          "MOTP": 0.9075826730048343,
+          "IDF1": 0.7468458379992534,
+          "precision": 0.9223386977705595,
+          "recall": 0.9433705829054666
+        },
+        "counts": {
+          "TP": 6247,
+          "FP": 526,
+          "FN": 375,
+          "IDSW": 34,
+          "Frag": 57
+        }
+      }
+    },
+    "E06-B": {
+      "v_ITo3sCnpw_k_c010": {
+        "frames": 560,
+        "seconds": 165.557,
+        "fps": 3.383,
+        "detector": {
+          "TP": 7393,
+          "FP": 998,
+          "FN": 312,
+          "duplicates": 18,
+          "crowded_gt": 890,
+          "crowded_matched": 755,
+          "detections": 8391,
+          "matched_iou_sum": 6422.637639470932,
+          "small_gt": 5535,
+          "small_matched": 5230,
+          "small_iou_sum": 4456.402845114158,
+          "medium_gt": 2021,
+          "medium_matched": 2016,
+          "medium_iou_sum": 1833.3482968492922,
+          "large_gt": 149,
+          "large_matched": 147,
+          "large_iou_sum": 132.88649750748283,
+          "precision": 0.8810630437373376,
+          "recall": 0.9595068137573004,
+          "crowded_recall": 0.848314606741573,
+          "mean_matched_iou": 0.8687457918938093,
+          "sizes": {
+            "small": {
+              "gt": 5535,
+              "tp": 5230,
+              "fn": 305,
+              "recall": 0.9448961156278229,
+              "mean_matched_iou": 0.8520846740180034
+            },
+            "medium": {
+              "gt": 2021,
+              "tp": 2016,
+              "fn": 5,
+              "recall": 0.9975259772389906,
+              "mean_matched_iou": 0.9093989567704822
+            },
+            "large": {
+              "gt": 149,
+              "tp": 147,
+              "fn": 2,
+              "recall": 0.9865771812080537,
+              "mean_matched_iou": 0.9039897789624682
+            }
+          }
+        },
+        "person_ids": 49,
+        "short_lived": 3,
+        "gaps": 16,
+        "ids_with_gaps": 10,
+        "input_shapes_nchw": [
+          [
+            1,
+            3,
+            384,
+            640
+          ]
+        ],
+        "model_stride": 32,
+        "rect": true,
+        "peak_working_set_bytes": 521175040,
+        "inference_latency_ms": {
+          "frames": 560,
+          "mean": 258.9563644603394,
+          "median": 258.6250001331791,
+          "p95": 300.84194492083043
+        },
+        "scores_fraction": {
+          "HOTA": 0.6507754067164613,
+          "DetA": 0.7509254795551017,
+          "AssA": 0.5667904902714932,
+          "MOTA": 0.8473718364698248,
+          "MOTP": 0.8720192137407131,
+          "IDF1": 0.7125453602903059,
+          "precision": 0.9248091109097968,
+          "recall": 0.92744970798183
+        },
+        "counts": {
+          "TP": 7146,
+          "FP": 581,
+          "FN": 559,
+          "IDSW": 36,
+          "Frag": 64
+        }
+      },
+      "v_2QhNRucNC7E_c017": {
+        "frames": 450,
+        "seconds": 136.041,
+        "fps": 3.308,
+        "detector": {
+          "TP": 6391,
+          "FP": 885,
+          "FN": 231,
+          "duplicates": 35,
+          "crowded_gt": 916,
+          "crowded_matched": 786,
+          "detections": 7276,
+          "matched_iou_sum": 5630.915361074849,
+          "small_gt": 5348,
+          "small_matched": 5131,
+          "small_iou_sum": 4474.192333993722,
+          "medium_gt": 1223,
+          "medium_matched": 1209,
+          "medium_iou_sum": 1115.0231201029756,
+          "large_gt": 51,
+          "large_matched": 51,
+          "large_iou_sum": 41.699906978151944,
+          "precision": 0.8783672347443651,
+          "recall": 0.9651162790697675,
+          "crowded_recall": 0.8580786026200873,
+          "mean_matched_iou": 0.8810695291933733,
+          "sizes": {
+            "small": {
+              "gt": 5348,
+              "tp": 5131,
+              "fn": 217,
+              "recall": 0.9594240837696335,
+              "mean_matched_iou": 0.8719922693419844
+            },
+            "medium": {
+              "gt": 1223,
+              "tp": 1209,
+              "fn": 14,
+              "recall": 0.9885527391659853,
+              "mean_matched_iou": 0.9222689165450584
+            },
+            "large": {
+              "gt": 51,
+              "tp": 51,
+              "fn": 0,
+              "recall": 1.0,
+              "mean_matched_iou": 0.8176452348657244
+            }
+          }
+        },
+        "person_ids": 46,
+        "short_lived": 5,
+        "gaps": 26,
+        "ids_with_gaps": 16,
+        "input_shapes_nchw": [
+          [
+            1,
+            3,
+            384,
+            640
+          ]
+        ],
+        "model_stride": 32,
+        "rect": true,
+        "peak_working_set_bytes": 523370496,
+        "inference_latency_ms": {
+          "frames": 450,
+          "mean": 262.55091444227014,
+          "median": 264.27009992767125,
+          "p95": 300.6953299744054
+        },
+        "scores_fraction": {
+          "HOTA": 0.6513155769086163,
+          "DetA": 0.7585147821795153,
+          "AssA": 0.5604509887728194,
+          "MOTA": 0.8408335850196316,
+          "MOTP": 0.8856757173737737,
+          "IDF1": 0.7126975724117068,
+          "precision": 0.9251628541130131,
+          "recall": 0.9222289338568408
+        },
+        "counts": {
+          "TP": 6107,
+          "FP": 494,
+          "FN": 515,
+          "IDSW": 45,
+          "Frag": 70
+        }
+      }
+    }
+  },
+  "combined": {
+    "E03-C": {
+      "scores_fraction": {
+        "HOTA": 0.5776047130093623,
+        "DetA": 0.6853647990300563,
+        "AssA": 0.4892945563475685,
+        "MOTA": 0.7908145459621694,
+        "MOTP": 0.8466844850529366,
+        "IDF1": 0.6439502288329519,
+        "precision": 0.9192874422696283,
+        "recall": 0.8752704683464787
+      },
+      "counts": {
+        "TP": 12540,
+        "FP": 1101,
+        "FN": 1787,
+        "IDSW": 109,
+        "Frag": 195
+      },
+      "detector": {
+        "TP": 13426,
+        "FP": 2158,
+        "FN": 901,
+        "duplicates": 114,
+        "crowded_gt": 1806,
+        "crowded_matched": 1366,
+        "detections": 15584,
+        "matched_iou_sum": 11290.86216174964,
+        "small_gt": 10883,
+        "small_matched": 10013,
+        "small_iou_sum": 8288.27318274045,
+        "medium_gt": 3244,
+        "medium_matched": 3217,
+        "medium_iou_sum": 2834.663192189907,
+        "large_gt": 200,
+        "large_matched": 196,
+        "large_iou_sum": 167.92578681928137,
+        "precision": 0.8615246406570842,
+        "recall": 0.9371117470510225,
+        "crowded_recall": 0.7563676633444075,
+        "mean_matched_iou": 0.8409699211790287,
+        "sizes": {
+          "small": {
+            "gt": 10883,
+            "tp": 10013,
+            "fn": 870,
+            "recall": 0.9200588073141597,
+            "mean_matched_iou": 0.8277512416598871
+          },
+          "medium": {
+            "gt": 3244,
+            "tp": 3217,
+            "fn": 27,
+            "recall": 0.9916769420468557,
+            "mean_matched_iou": 0.8811511321696944
+          },
+          "large": {
+            "gt": 200,
+            "tp": 196,
+            "fn": 4,
+            "recall": 0.98,
+            "mean_matched_iou": 0.8567642184657213
+          }
+        }
+      },
+      "seconds": 130.476,
+      "fps": 7.740887212974034,
+      "person_ids": 108,
+      "short_lived": 7,
+      "gaps": 66,
+      "ids_with_gaps": 35,
+      "inference_latency_ms": {
+        "frames": 1010,
+        "mean": 101.35112643440134,
+        "median": 108.21679991204292,
+        "p95": 151.717895118054
+      },
+      "peak_working_set_bytes": 443039744
+    },
+    "E05-A": {
+      "scores_fraction": {
+        "HOTA": 0.6512775005029108,
+        "DetA": 0.7408156759901005,
+        "AssA": 0.5740998718274009,
+        "MOTA": 0.8309485586654568,
+        "MOTP": 0.8746441030182157,
+        "IDF1": 0.721095546727995,
+        "precision": 0.9169160114118712,
+        "recall": 0.919731974593425
+      },
+      "counts": {
+        "TP": 13177,
+        "FP": 1194,
+        "FN": 1150,
+        "IDSW": 78,
+        "Frag": 141
+      },
+      "detector": {
+        "TP": 13730,
+        "FP": 2698,
+        "FN": 597,
+        "duplicates": 52,
+        "crowded_gt": 1806,
+        "crowded_matched": 1510,
+        "detections": 16428,
+        "matched_iou_sum": 11962.511905175304,
+        "small_gt": 10883,
+        "small_matched": 10315,
+        "small_iou_sum": 8872.17085644892,
+        "medium_gt": 3244,
+        "medium_matched": 3217,
+        "medium_iou_sum": 2913.296714334356,
+        "large_gt": 200,
+        "large_matched": 198,
+        "large_iou_sum": 177.04433439202913,
+        "precision": 0.8357682006330655,
+        "recall": 0.9583304250715432,
+        "crowded_recall": 0.8361018826135105,
+        "mean_matched_iou": 0.871268164979993,
+        "sizes": {
+          "small": {
+            "gt": 10883,
+            "tp": 10315,
+            "fn": 568,
+            "recall": 0.9478085086832675,
+            "mean_matched_iou": 0.8601232046969385
+          },
+          "medium": {
+            "gt": 3244,
+            "tp": 3217,
+            "fn": 27,
+            "recall": 0.9916769420468557,
+            "mean_matched_iou": 0.9055942537564052
+          },
+          "large": {
+            "gt": 200,
+            "tp": 198,
+            "fn": 2,
+            "recall": 0.99,
+            "mean_matched_iou": 0.8941633050102481
+          }
+        }
+      },
+      "seconds": 230.608,
+      "fps": 4.379726635676126,
+      "person_ids": 102,
+      "short_lived": 8,
+      "gaps": 42,
+      "ids_with_gaps": 31,
+      "inference_latency_ms": {
+        "frames": 1010,
+        "mean": 190.47168079500852,
+        "median": 181.7887999350205,
+        "p95": 238.27769001945853
+      },
+      "peak_working_set_bytes": 477515776
+    },
+    "E06-A": {
+      "scores_fraction": {
+        "HOTA": 0.7044490474836614,
+        "DetA": 0.7888574787845847,
+        "AssA": 0.6301761645389472,
+        "MOTA": 0.863125567111049,
+        "MOTP": 0.8973248496347777,
+        "IDF1": 0.7671280038559526,
+        "precision": 0.9220055710306406,
+        "recall": 0.9472324980805472
+      },
+      "counts": {
+        "TP": 13571,
+        "FP": 1148,
+        "FN": 756,
+        "IDSW": 57,
+        "Frag": 108
+      },
+      "detector": {
+        "TP": 13905,
+        "FP": 2281,
+        "FN": 422,
+        "duplicates": 23,
+        "crowded_gt": 1806,
+        "crowded_matched": 1599,
+        "detections": 16186,
+        "matched_iou_sum": 12451.507393505959,
+        "small_gt": 10883,
+        "small_matched": 10476,
+        "small_iou_sum": 9274.029211750985,
+        "medium_gt": 3244,
+        "medium_matched": 3229,
+        "medium_iou_sum": 2994.8792752559034,
+        "large_gt": 200,
+        "large_matched": 200,
+        "large_iou_sum": 182.59890649907106,
+        "precision": 0.85907574447053,
+        "recall": 0.9705451245899351,
+        "crowded_recall": 0.8853820598006644,
+        "mean_matched_iou": 0.8954697873790693,
+        "sizes": {
+          "small": {
+            "gt": 10883,
+            "tp": 10476,
+            "fn": 407,
+            "recall": 0.9626022236515667,
+            "mean_matched_iou": 0.885264338655115
+          },
+          "medium": {
+            "gt": 3244,
+            "tp": 3229,
+            "fn": 15,
+            "recall": 0.9953760789149199,
+            "mean_matched_iou": 0.9274943559169723
+          },
+          "large": {
+            "gt": 200,
+            "tp": 200,
+            "fn": 0,
+            "recall": 1.0,
+            "mean_matched_iou": 0.9129945324953553
+          }
+        }
+      },
+      "seconds": 480.32800000000003,
+      "fps": 2.102729801302443,
+      "person_ids": 88,
+      "short_lived": 8,
+      "gaps": 27,
+      "ids_with_gaps": 16,
+      "inference_latency_ms": {
+        "frames": 1010,
+        "mean": 432.66250663114215,
+        "median": 435.3053499944508,
+        "p95": 482.6502150390297
+      },
+      "peak_working_set_bytes": 583143424
+    },
+    "E06-B": {
+      "scores_fraction": {
+        "HOTA": 0.651033146756118,
+        "DetA": 0.7542649174514475,
+        "AssA": 0.5638911074111208,
+        "MOTA": 0.8443498289942067,
+        "MOTP": 0.8783121487506808,
+        "IDF1": 0.7126155993718374,
+        "precision": 0.9249720826353992,
+        "recall": 0.9250366440985551
+      },
+      "counts": {
+        "TP": 13253,
+        "FP": 1075,
+        "FN": 1074,
+        "IDSW": 81,
+        "Frag": 134
+      },
+      "detector": {
+        "TP": 13784,
+        "FP": 1883,
+        "FN": 543,
+        "duplicates": 53,
+        "crowded_gt": 1806,
+        "crowded_matched": 1541,
+        "detections": 15667,
+        "matched_iou_sum": 12053.55300054578,
+        "small_gt": 10883,
+        "small_matched": 10361,
+        "small_iou_sum": 8930.59517910788,
+        "medium_gt": 3244,
+        "medium_matched": 3225,
+        "medium_iou_sum": 2948.3714169522677,
+        "large_gt": 200,
+        "large_matched": 198,
+        "large_iou_sum": 174.58640448563477,
+        "precision": 0.8798110678496203,
+        "recall": 0.9620995323515041,
+        "crowded_recall": 0.853266888150609,
+        "mean_matched_iou": 0.8744597359653061,
+        "sizes": {
+          "small": {
+            "gt": 10883,
+            "tp": 10361,
+            "fn": 522,
+            "recall": 0.9520352843884958,
+            "mean_matched_iou": 0.8619433625236831
+          },
+          "medium": {
+            "gt": 3244,
+            "tp": 3225,
+            "fn": 19,
+            "recall": 0.9941430332922319,
+            "mean_matched_iou": 0.9142236951789977
+          },
+          "large": {
+            "gt": 200,
+            "tp": 198,
+            "fn": 2,
+            "recall": 0.99,
+            "mean_matched_iou": 0.881749517604216
+          }
+        }
+      },
+      "seconds": 301.59799999999996,
+      "fps": 3.348828573133775,
+      "person_ids": 95,
+      "short_lived": 8,
+      "gaps": 42,
+      "ids_with_gaps": 26,
+      "inference_latency_ms": {
+        "frames": 1010,
+        "mean": 260.55789663050655,
+        "median": 261.4689499605447,
+        "p95": 300.87339498568326
+      },
+      "peak_working_set_bytes": 523370496
+    }
+  },
+  "size_bins_px2": {
+    "small": [
+      0,
+      4096
+    ],
+    "medium": [
+      4096,
+      9216
+    ],
+    "large": [
+      9216,
+      null
+    ]
+  },
+  "checkpoints": {
+    "yolo11n.pt": {
+      "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+      "bytes": 5613764,
+      "parameters": 2624080,
+      "names": {
+        "0": "person",
+        "1": "bicycle",
+        "2": "car",
+        "3": "motorcycle",
+        "4": "airplane",
+        "5": "bus",
+        "6": "train",
+        "7": "truck",
+        "8": "boat",
+        "9": "traffic light",
+        "10": "fire hydrant",
+        "11": "stop sign",
+        "12": "parking meter",
+        "13": "bench",
+        "14": "bird",
+        "15": "cat",
+        "16": "dog",
+        "17": "horse",
+        "18": "sheep",
+        "19": "cow",
+        "20": "elephant",
+        "21": "bear",
+        "22": "zebra",
+        "23": "giraffe",
+        "24": "backpack",
+        "25": "umbrella",
+        "26": "handbag",
+        "27": "tie",
+        "28": "suitcase",
+        "29": "frisbee",
+        "30": "skis",
+        "31": "snowboard",
+        "32": "sports ball",
+        "33": "kite",
+        "34": "baseball bat",
+        "35": "baseball glove",
+        "36": "skateboard",
+        "37": "surfboard",
+        "38": "tennis racket",
+        "39": "bottle",
+        "40": "wine glass",
+        "41": "cup",
+        "42": "fork",
+        "43": "knife",
+        "44": "spoon",
+        "45": "bowl",
+        "46": "banana",
+        "47": "apple",
+        "48": "sandwich",
+        "49": "orange",
+        "50": "broccoli",
+        "51": "carrot",
+        "52": "hot dog",
+        "53": "pizza",
+        "54": "donut",
+        "55": "cake",
+        "56": "chair",
+        "57": "couch",
+        "58": "potted plant",
+        "59": "bed",
+        "60": "dining table",
+        "61": "toilet",
+        "62": "tv",
+        "63": "laptop",
+        "64": "mouse",
+        "65": "remote",
+        "66": "keyboard",
+        "67": "cell phone",
+        "68": "microwave",
+        "69": "oven",
+        "70": "toaster",
+        "71": "sink",
+        "72": "refrigerator",
+        "73": "book",
+        "74": "clock",
+        "75": "vase",
+        "76": "scissors",
+        "77": "teddy bear",
+        "78": "hair drier",
+        "79": "toothbrush"
+      },
+      "task": "detect",
+      "stride": [
+        8.0,
+        16.0,
+        32.0
+      ],
+      "architecture": "yolo11n.yaml",
+      "training_data": "/usr/src/ultralytics/ultralytics/cfg/datasets/coco.yaml",
+      "checkpoint_ultralytics": "8.2.100",
+      "checkpoint_date": "2024-09-25T21:10:26.629566",
+      "epoch": -1,
+      "inference_ultralytics": "8.4.227"
+    },
+    "yolo11s.pt": {
+      "sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+      "bytes": 19313732,
+      "parameters": 9458752,
+      "names": {
+        "0": "person",
+        "1": "bicycle",
+        "2": "car",
+        "3": "motorcycle",
+        "4": "airplane",
+        "5": "bus",
+        "6": "train",
+        "7": "truck",
+        "8": "boat",
+        "9": "traffic light",
+        "10": "fire hydrant",
+        "11": "stop sign",
+        "12": "parking meter",
+        "13": "bench",
+        "14": "bird",
+        "15": "cat",
+        "16": "dog",
+        "17": "horse",
+        "18": "sheep",
+        "19": "cow",
+        "20": "elephant",
+        "21": "bear",
+        "22": "zebra",
+        "23": "giraffe",
+        "24": "backpack",
+        "25": "umbrella",
+        "26": "handbag",
+        "27": "tie",
+        "28": "suitcase",
+        "29": "frisbee",
+        "30": "skis",
+        "31": "snowboard",
+        "32": "sports ball",
+        "33": "kite",
+        "34": "baseball bat",
+        "35": "baseball glove",
+        "36": "skateboard",
+        "37": "surfboard",
+        "38": "tennis racket",
+        "39": "bottle",
+        "40": "wine glass",
+        "41": "cup",
+        "42": "fork",
+        "43": "knife",
+        "44": "spoon",
+        "45": "bowl",
+        "46": "banana",
+        "47": "apple",
+        "48": "sandwich",
+        "49": "orange",
+        "50": "broccoli",
+        "51": "carrot",
+        "52": "hot dog",
+        "53": "pizza",
+        "54": "donut",
+        "55": "cake",
+        "56": "chair",
+        "57": "couch",
+        "58": "potted plant",
+        "59": "bed",
+        "60": "dining table",
+        "61": "toilet",
+        "62": "tv",
+        "63": "laptop",
+        "64": "mouse",
+        "65": "remote",
+        "66": "keyboard",
+        "67": "cell phone",
+        "68": "microwave",
+        "69": "oven",
+        "70": "toaster",
+        "71": "sink",
+        "72": "refrigerator",
+        "73": "book",
+        "74": "clock",
+        "75": "vase",
+        "76": "scissors",
+        "77": "teddy bear",
+        "78": "hair drier",
+        "79": "toothbrush"
+      },
+      "task": "detect",
+      "stride": [
+        8.0,
+        16.0,
+        32.0
+      ],
+      "architecture": "yolo11s.yaml",
+      "training_data": "/usr/src/ultralytics/ultralytics/cfg/datasets/coco.yaml",
+      "checkpoint_ultralytics": "8.2.100",
+      "checkpoint_date": "2024-09-25T21:10:26.744899",
+      "epoch": -1,
+      "inference_ultralytics": "8.4.227"
+    }
+  },
+  "repeated_latency": {
+    "warmup_frames": 4,
+    "frames_per_trial": 20,
+    "sample_indices_per_sequence": [
+      25,
+      70,
+      115,
+      160,
+      205,
+      250,
+      295,
+      340,
+      385,
+      430
+    ],
+    "trials": {
+      "E03-C": [
+        {
+          "frames": 20,
+          "mean": 145.848535024561,
+          "median": 144.42445000167936,
+          "p95": 205.38614992983642
+        },
+        {
+          "frames": 20,
+          "mean": 125.88825001148507,
+          "median": 112.7804999705404,
+          "p95": 201.43913009669635
+        }
+      ],
+      "E05-A": [
+        {
+          "frames": 20,
+          "mean": 208.4582749637775,
+          "median": 208.56749988161027,
+          "p95": 240.3938299510628
+        },
+        {
+          "frames": 20,
+          "mean": 201.91138504305854,
+          "median": 194.42840002011508,
+          "p95": 239.53616003273055
+        }
+      ],
+      "E06-A": [
+        {
+          "frames": 20,
+          "mean": 420.6941250246018,
+          "median": 421.81724996771663,
+          "p95": 470.87741495342925
+        },
+        {
+          "frames": 20,
+          "mean": 398.139410011936,
+          "median": 406.34299989324063,
+          "p95": 446.20088507654145
+        }
+      ],
+      "E06-B": [
+        {
+          "frames": 20,
+          "mean": 247.46462998446077,
+          "median": 248.31439997069538,
+          "p95": 275.876084913034
+        },
+        {
+          "frames": 20,
+          "mean": 263.989980018232,
+          "median": 271.5361500158906,
+          "p95": 304.9773700069636
+        }
+      ]
+    }
+  },
+  "detector_cases": {
+    "small_player_recovery": {
+      "sequence": "v_2QhNRucNC7E_c017",
+      "frame": 379,
+      "rank": [
+        7,
+        1
+      ],
+      "counts": {
+        "E05-A": {
+          "TP": 5,
+          "FP": 3,
+          "FN": 11,
+          "duplicates": 0,
+          "crowded_gt": 3,
+          "crowded_matched": 0,
+          "detections": 8,
+          "small_gt": 11,
+          "small_matched": 0,
+          "medium_gt": 5,
+          "medium_matched": 5,
+          "large_gt": 0,
+          "large_matched": 0
+        },
+        "E06-A": {
+          "TP": 12,
+          "FP": 2,
+          "FN": 4,
+          "duplicates": 0,
+          "crowded_gt": 3,
+          "crowded_matched": 1,
+          "detections": 14,
+          "small_gt": 11,
+          "small_matched": 7,
+          "medium_gt": 5,
+          "medium_matched": 5,
+          "large_gt": 0,
+          "large_matched": 0
+        }
+      }
+    },
+    "additional_false_positives": {
+      "sequence": "v_ITo3sCnpw_k_c010",
+      "frame": 303,
+      "rank": [
+        5,
+        0
+      ],
+      "counts": {
+        "E05-A": {
+          "TP": 13,
+          "FP": 6,
+          "FN": 2,
+          "duplicates": 0,
+          "crowded_gt": 2,
+          "crowded_matched": 1,
+          "detections": 19,
+          "small_gt": 11,
+          "small_matched": 9,
+          "medium_gt": 4,
+          "medium_matched": 4,
+          "large_gt": 0,
+          "large_matched": 0
+        },
+        "E06-A": {
+          "TP": 13,
+          "FP": 11,
+          "FN": 2,
+          "duplicates": 0,
+          "crowded_gt": 2,
+          "crowded_matched": 1,
+          "detections": 24,
+          "small_gt": 11,
+          "small_matched": 9,
+          "medium_gt": 4,
+          "medium_matched": 4,
+          "large_gt": 0,
+          "large_matched": 0
+        }
+      }
+    }
+  },
+  "identity_cases": {
+    "identity_switch_added": {
+      "sequence": "v_ITo3sCnpw_k_c010",
+      "frame": 37,
+      "gt_id": 8,
+      "ids": {
+        "E05-A": [
+          8,
+          8
+        ],
+        "E06-A": [
+          6,
+          10
+        ]
+      }
+    },
+    "identity_preserved": {
+      "sequence": "v_ITo3sCnpw_k_c010",
+      "frame": 164,
+      "gt_id": 8,
+      "ids": {
+        "E05-A": [
+          94,
+          100
+        ],
+        "E06-A": [
+          10,
+          10
+        ]
+      }
+    }
+  }
+}

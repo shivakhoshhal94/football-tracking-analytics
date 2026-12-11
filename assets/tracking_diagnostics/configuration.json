@@ -1,0 +1,35 @@
+{
+  "ultralytics": "8.4.227",
+  "detector": {
+    "checkpoint": "yolo11n.pt",
+    "task": "detect",
+    "mode": "predict",
+    "classes": {"0": "person", "32": "sports ball"},
+    "device_saved_run": "cpu",
+    "device_selection": "cuda:0 if available, otherwise cpu",
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.5,
+    "max_det": 300,
+    "batch": 1,
+    "rect": true,
+    "augment": false,
+    "agnostic_nms": false,
+    "end2end": false,
+    "quantize": null,
+    "precision_saved_run": "FP32",
+    "compile": false,
+    "dnn": false,
+    "tile": false,
+    "verbose": false,
+    "save": false
+  },
+  "input": {"file": "input/match_20s.mp4", "width": 1590, "height": 676, "fps": 30, "frames": 600},
+  "tracking": {
+    "entry_point": "ultralytics.trackers.byte_tracker.BYTETracker.update",
+    "update_cadence": "Once per decoded frame, both classes in one tracker",
+    "package_yaml": "ultralytics/cfg/trackers/bytetrack.yaml",
+    "snapshot": "bytetrack.resolved.yaml",
+    "yaml_sha256": "395701d947a749179dee3e327b1181b730c4ca98e7cac5a2ab05280aae573b8b"
+  }
+}
