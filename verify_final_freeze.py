@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from final_benchmark import ASSETS, configurations
+from experiments.final_benchmark import configurations
 
 ARCHIVES = {
     "E00/E01": ("confidence_replication", "confidence_replication/combined"),
@@ -21,6 +21,7 @@ ARCHIVES = {
     "E07": ("e07_tracker_comparison", "e07_tracker/scored"),
     "E08": ("e08_reid", "e08_reid/scored"),
 }
+ASSETS = Path("assets/sportsmot")
 BASELINE = Path("outputs/baseline")
 ARTIFACTS = (Path("baseline_tracking.py"), Path("input/match_20s.mp4"), BASELINE / "tracks.csv",
              BASELINE / "tracked_video.mp4", BASELINE / "run_summary.json")
@@ -60,7 +61,7 @@ def main(output):
             if any(a[label][key] != b[label][key] for key in ("scores_fraction", "counts")):
                 raise ValueError(f"Archived metric mismatch: {experiment} {label}")
         checked[experiment] = {"asset_sha256": digest(published), "run_sha256": digest(local), "runs": list(a)}
-    original_tracker = YAML.load("assets/tracking_diagnostics/bytetrack.resolved.yaml")
+    original_tracker = YAML.load("configs/bytetrack.resolved.yaml")
     e07 = archive(Path("outputs/sportsmot/e07_tracker/configs.json"))["resolved"]["E07-B"]
     if configs["E00"]["tracker"] != original_tracker or configs["E07-B"]["tracker"] != e07:
         raise ValueError("Frozen tracker parameters differ from archive")
