@@ -74,3 +74,9 @@ The reports identify required local archives, checkpoints and source sequences. 
 ```
 
 The freeze check requires the private baseline and development archives. Consult the upstream terms before redistributing models or data. [SportsMOT](https://github.com/MCG-NJU/SportsMOT) · [YOLO11](https://docs.ultralytics.com/models/yolo11/) · [TrackEval](https://github.com/JonathonLuiten/TrackEval)
+
+## Licensing and dataset attribution
+
+The project source is licensed under the [GNU Affero General Public License, version 3](LICENSE). Ultralytics YOLO11, ByteTrack and BoT-SORT are used through Ultralytics and retain their upstream notices and terms. TrackEval is an MIT-licensed dependency. Package dependencies are installed separately. [Ultralytics terms](https://www.ultralytics.com/license) · [TrackEval license](https://github.com/JonathonLuiten/TrackEval/blob/master/LICENSE)
+
+The benchmark uses SportsMOT by Cui et al. (ICCV 2023). The authors list the dataset under CC BY-NC 4.0. Obtain the data from the authors and check their terms before reuse. This repository distributes source code, statistical plots and benchmark summaries. SportsMOT data and annotations, broadcast footage and derived screenshots, private videos and model checkpoints are excluded. [SportsMOT paper](https://openaccess.thecvf.com/content/ICCV2023/papers/Cui_SportsMOT_A_Large_Multi-Object_Tracking_Dataset_in_Multiple_Sports_Scenes_ICCV_2023_paper.pdf) · [Official dataset release](https://huggingface.co/datasets/MCG-NJU/SportsMOT)
